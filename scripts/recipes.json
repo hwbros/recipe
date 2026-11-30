@@ -1,7 +1,7 @@
 {
   "categories": [
     { "name": "육류 요리", "recipes": ["donteki", "deungsim", "maneul-galbisal", "hamburg", "gabrisal-suyuk", "hangjeongsal-kimchijjim", "baechu-chadol-mokssal-jjim"] },
-    { "name": "해산물 요리", "recipes": ["geumtae", "samchi", "kkul-daegu-steak"] },
+    { "name": "해산물 요리", "recipes": ["geumtae", "samchi", "kkul-daegu-steak", "galchi-jorim"] },
     { "name": "닭 요리", "recipes": ["cheese-buldak"] },
     { "name": "중식", "recipes": ["eohyang-gaji", "tangsuyuk", "cup-xiaolongbao"] },
     { "name": "일식 나베 & 철판요리", "recipes": ["syabu", "sukiyaki", "okonomiyaki"] },
@@ -35,6 +35,7 @@
     "aehobak-bokkeum": { "title": "애호박볶음", "md": "애호박볶음.md" },
     "kimchi-jjigae": { "title": "돼지고기 김치찌개", "md": "돼지고기 김치찌개.md" },
     "baechu-chadol-mokssal-jjim": { "title": "배추 차돌박이 목살 찜", "md": "배추 차돌박이 목살 찜.md" },
-    "cup-xiaolongbao": { "title": "컵 샤오롱바오", "md": "컵 샤오롱바오.md" }
+    "cup-xiaolongbao": { "title": "컵 샤오롱바오", "md": "컵 샤오롱바오.md" },
+    "galchi-jorim": { "title": "갈치조림", "md": "갈치조림.md" }
   }
 }
