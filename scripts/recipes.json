@@ -2,7 +2,7 @@
   "categories": [
     { "name": "육류 요리", "recipes": ["donteki", "deungsim", "maneul-galbisal", "hamburg", "gabrisal-suyuk", "hangjeongsal-kimchijjim", "baechu-chadol-mokssal-jjim"] },
     { "name": "해산물 요리", "recipes": ["geumtae", "samchi", "kkul-daegu-steak", "galchi-jorim"] },
-    { "name": "닭 요리", "recipes": ["cheese-buldak"] },
+    { "name": "닭 요리", "recipes": ["cheese-buldak", "dakgalbi"] },
     { "name": "중식", "recipes": ["eohyang-gaji", "tangsuyuk", "cup-xiaolongbao", "chadol-kkanpung-dubu"] },
     { "name": "일식 나베 & 철판요리", "recipes": ["syabu", "sukiyaki", "okonomiyaki"] },
     { "name": "한식 국·찌개 & 만능양념", "recipes": ["doenjang", "jjaguri", "kongnamul-guk", "kimchi-jjigae"] },
@@ -38,6 +38,7 @@
     "cup-xiaolongbao": { "title": "컵 샤오롱바오", "md": "컵 샤오롱바오.md" },
     "galchi-jorim": { "title": "갈치조림", "md": "갈치조림.md" },
     "egg-pancake": { "title": "계란 팬케이크", "md": "계란 팬케이크.md" },
-    "chadol-kkanpung-dubu": { "title": "차돌박이 깐풍두부", "md": "차돌박이 깐풍두부.md" }
+    "chadol-kkanpung-dubu": { "title": "차돌박이 깐풍두부", "md": "차돌박이 깐풍두부.md" },
+    "dakgalbi": { "title": "닭갈비", "md": "닭갈비.md" }
   }
 }
